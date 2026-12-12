@@ -9,6 +9,8 @@ Screenshots:
 <img width="1145" height="321" alt="Guess incorrect" src="https://github.com/user-attachments/assets/a6402185-2617-4b39-9728-3be6e93795fb" />
 <img width="1083" height="325" alt="Guess 3" src="https://github.com/user-attachments/assets/aba2713f-57bc-4297-8078-a193585f9df1" />
 <img width="1108" height="322" alt="Guess i 4" src="https://github.com/user-attachments/assets/397285c2-132e-4d36-beaa-3b9c9797b945" />
+<img width="1094" height="324" alt="Word gotten correctly" src="https://github.com/user-attachments/assets/295c3230-2185-4509-ad8c-de8e3ebdf1bf" />
+
 
 ## What's Inside
 - [PhoneBookApp]: [object-oriented programming examples]
